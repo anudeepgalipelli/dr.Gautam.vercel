@@ -90,7 +90,7 @@ export function HomePage() {
               <img src={resolveAsset(images.doctorCutout)} alt={doctor.name} loading="lazy" className="absolute bottom-0 left-[-14%] w-[128%] max-w-none" />
             </div>
 
-            <div className="float-y absolute -right-3 top-3 rounded-2xl bg-white px-5 py-4 shadow-2xl ring-1 ring-sand-200 md:-right-6">
+            <div className="float-y absolute -right-3 bottom-36 rounded-2xl bg-white px-5 py-4 shadow-2xl ring-1 ring-sand-200 md:-right-6">
               <p className="text-xs font-bold uppercase tracking-wider text-muted">{home.doctorQualificationsLabel}</p>
               <p className="mt-1 font-display text-lg font-semibold text-pine-950">{doctor.credentials}</p>
             </div>
